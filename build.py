@@ -15,14 +15,14 @@ labels = {
     'zh': {
         'html_lang': 'zh-CN', 'locale': 'zh_CN',
         'home': '首页', 'about': '关于', 'research': '研究与论文',
-        'teaching': '教学与学习工具', 'projects': '教学工具与项目',
+        'teaching': '学习与教学', 'projects': '作品与项目',
         'education': '学习与研究经历', 'experience': '教学经历',
         'life': '书桌之外', 'features': '功能与使用场景',
         'overview': '项目介绍', 'visit': '访问项目',
         'explainers': '从一个问题读懂研究', 'source': '阅读原文',
         'learning_goal': '学习目标', 'lab': '波的叠加实验',
         'skip': '跳至正文', 'nav': '主导航', 'languages': '语言',
-        'home_title': '亓炳堃 Bingkun Qi — 物理 · 教学 · AI',
+        'home_title': '亓炳堃 Bingkun Qi — 物理 · 教学 · 故事',
         'about_title': '关于亓炳堃 — Bingkun Qi',
         'research_description': '非厄米光子学、PT 对称性与光学零模相关研究及精选论文。',
         'teaching_description': '物理、数学与高等数学教学经历，以及从课堂需求出发开发的题库和学生反馈工具。',
@@ -31,14 +31,14 @@ labels = {
     'en': {
         'html_lang': 'en', 'locale': 'en_US',
         'home': 'Home', 'about': 'About', 'research': 'Research & publications',
-        'teaching': 'Teaching & learning tools', 'projects': 'Teaching tools & projects',
+        'teaching': 'Learning & teaching', 'projects': 'Work & projects',
         'education': 'Learning & research', 'experience': 'Teaching experience',
         'life': 'Beyond the desk', 'features': 'Features and use cases',
         'overview': 'About this project', 'visit': 'Open project',
         'explainers': 'A question to enter the research', 'source': 'Read the source',
         'learning_goal': 'Learning goal', 'lab': 'Wave superposition lab',
         'skip': 'Skip to content', 'nav': 'Main navigation', 'languages': 'Language',
-        'home_title': 'Bingkun Qi — Physics · Teaching · AI',
+        'home_title': 'Bingkun Qi — Physics · Teaching · Stories',
         'about_title': 'About Bingkun Qi',
         'research_description': 'Selected research and publications on non-Hermitian photonics, parity–time symmetry and photonic zero modes.',
         'teaching_description': 'Teaching physics, mathematics and advanced mathematics, with question banks and student feedback tools built around classroom needs.',
@@ -72,8 +72,19 @@ def project_cards(language, projects):
         f'<article><p class="small-label">{esc(project["kicker"])}</p>'
         f'<h3><a href="{localized_path(language, "projects/" + project["id"])}">'
         f'{esc(project["title"])}</a></h3>'
-        f'<p>{esc(project["summary"])}</p></article>'
+        f'<p>{esc(project["summary"])}</p>'
+        f'<p>{esc(project.get("status", ""))}</p></article>'
         for project in projects
+    )
+
+
+def portfolio_groups(language):
+    d = data[language]
+    return ''.join(
+        f'<section id="{esc(category["id"])}"><h2>{esc(category["title"])}</h2>'
+        f'<p>{esc(category["intro"])}</p>'
+        f'{project_cards(language, [p for p in d["projects"] if p["category"] == category["id"]])}</section>'
+        for category in d['portfolio']['categories']
     )
 
 
@@ -166,6 +177,8 @@ def page_details(language, route):
         return f'{t["research"]} — Bingkun Qi', t['research_description']
     if route == 'teaching':
         return f'{d["teachingOverview"]["title"]} — Bingkun Qi', d['teachingOverview']['intro']
+    if route == 'projects':
+        return f'{d["portfolio"]["title"]} — Bingkun Qi', d['portfolio']['intro']
     project_id = route.removeprefix('projects/')
     project = next(p for p in d['projects'] if p['id'] == project_id)
     return f'{project["title"]} — Bingkun Qi', project['summary']
@@ -191,14 +204,12 @@ def fallback_content(language, route):
     d, t = data[language], labels[language]
     title, description = page_details(language, route)
     navigation = []
-    for target, key in [('', 'home'), ('teaching', 'teaching'),
+    for target, key in [('', 'home'), ('projects', 'projects'), ('teaching', 'teaching'),
                         ('research', 'research'), ('about', 'about')]:
         current = ' aria-current="page"' if route == target else ''
         navigation.append(
             f'<a href="{localized_path(language, target)}"{current}>{esc(t[key])}</a>'
         )
-    navigation.insert(1, f'<a href="{localized_path(language)}#physics-lab">'
-                      f'{"物理演示" if language == "zh" else "Physics demos"}</a>')
     language_links = ' / '.join(
         f'<a href="{localized_path(code, route)}" lang="{labels[code]["html_lang"]}"'
         f' hreflang="{labels[code]["html_lang"]}">{name}</a>'
@@ -208,10 +219,13 @@ def fallback_content(language, route):
     if not route:
         sections.append(paragraphs(d['about']['paragraphs']))
         sections.append(f'<section id="projects"><h2>{esc(t["projects"])}</h2>'
-                        f'{project_cards(language, d["projects"])}</section>')
+                        f'{project_cards(language, [next(p for p in d["projects"] if p["id"] == item) for item in d["portfolio"]["featuredIds"]])}'
+                        f'<p><a href="{localized_path(language, "projects")}">{esc(t["projects"])}</a></p></section>')
         sections.append(physics_hub(language))
         sections.append(f'<section><h2>{esc(t["research"])}</h2>'
                         f'{paper_cards(d["papers"])}</section>')
+    elif route == 'projects':
+        sections.append(portfolio_groups(language))
     elif route == 'about':
         sections.append(paragraphs(d['about']['paragraphs']))
         education = ''.join(
@@ -231,6 +245,8 @@ def fallback_content(language, route):
         sections.append(f'<section><h2>{esc(t["research"])}</h2>'
                         f'{paper_cards(d["papers"])}</section>')
     elif route == 'teaching':
+        learning = next(p for p in d['projects'] if p['id'] == 'physics-learning-platform')
+        sections.append(project_cards(language, [learning]))
         sample = next(p for p in d['projects'] if p['id'] == 'teaching-design')
         sections.append(project_cards(language, [sample]))
         sections.append(f'<p><a href="{localized_path(language)}#physics-lab">{esc(d["physicsHub"]["teachingLink"])} →</a></p>')
@@ -240,7 +256,7 @@ def fallback_content(language, route):
                         f'{item_list(d["about"]["teaching"])}</section>')
         sections.append(paragraphs(d['about']['paragraphs'][-1:]))
         sections.append(f'<section id="projects"><h2>{esc(t["projects"])}</h2>'
-                        f'{project_cards(language, d["projects"])}</section>')
+                        f'{project_cards(language, [p for p in d["projects"] if p["category"] == "learning"])}</section>')
     else:
         project = next(p for p in d['projects'] if route == f'projects/{p["id"]}')
         sections.append(f'<section><h2>{esc(t["overview"])}</h2>'
@@ -282,7 +298,7 @@ def fallback_content(language, route):
         f'<header class="static-header wrap"><a class="brand" href="{localized_path(language)}">'
         f'Bingkun Qi / 亓炳堃</a><nav aria-label="{esc(t["nav"])}">{" ".join(navigation)}</nav>'
         f'<div aria-label="{esc(t["languages"])}">{language_links}</div></header>'
-        f'<main id="main" class="wrap inner-main static-main"><p class="eyebrow">PHYSICS / TEACHING / AI</p>'
+        f'<main id="main" class="wrap inner-main static-main"><p class="eyebrow">PHYSICS / TEACHING / STORIES</p>'
         f'<h1>{esc(title)}</h1><p>{esc(description)}</p>{"".join(sections)}'
         f'<noscript><p>{esc(t["noscript"])}</p></noscript></main>'
         f'<footer class="static-footer wrap"><span>Bingkun Qi / 亓炳堃</span>'
@@ -359,7 +375,7 @@ def write_page(language, route, output_route):
     (directory / 'index.html').write_text(document, encoding='utf-8')
 
 
-routes = ['', 'about', 'research', 'teaching'] + [
+routes = ['', 'about', 'research', 'teaching', 'projects'] + [
     f'projects/{project["id"]}' for project in data['zh']['projects']
 ]
 if {project['id'] for project in data['zh']['projects']} != {

@@ -4,7 +4,8 @@
       "intro": "我是亓炳堃，一名国际学校理科教师，教授物理、数学与高等数学。",
       "paragraphs": [
         "我的学习与研究经历跨越复旦大学、纽约市立大学、北京大学和洛桑联邦理工学院，研究兴趣集中在非厄米光子学。我也已获得亚利桑那州立大学的 Master of Engineering, Computing and Technology 学位。",
-        "从物理研究到课堂教学，我一直喜欢把复杂问题拆解成可以理解、可以尝试的步骤。现在，我也在探索用 AI 辅助开发教学工具，将备课中的具体需求做成可使用的题库与练习网站。"
+        "从物理研究到课堂教学，我一直喜欢把复杂问题拆解成可以理解、可以尝试的步骤。现在，我也在探索用 AI 辅助开发教学工具，将备课中的具体需求做成可使用的题库与练习网站。",
+        "课堂之外，我也用漫画、有声漫剧与短视频讲科学和历史。从日常观察到人物故事，我希望让好奇心找到更多可以阅读、观看和讨论的形式。"
       ],
       "teaching": [
         "国际学校物理、数学与高等数学教学",
@@ -95,7 +96,8 @@
         "story": [
           "围绕一个知识点准备练习，往往要在多份试卷之间来回查找。我把题目按课程阶段、主题与子主题组织起来，让筛选、选题和打印设置形成连续的备课流程。",
           "页面展示的是 AS 使用场景；原应用也提供 A2 内容。截图记录了 AS 筛选和波动专题选题，不代表学生作答记录。"
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "student-feedback",
@@ -111,7 +113,8 @@
         "story": [
           "课堂里的困惑需要一个清晰的表达入口。这个项目把教师与学生的登录路径分开，并提供中英文界面，围绕日常教学反馈展开。",
           "下面用一个虚构的波动课场景，解释我关注的沟通问题：学生如何说清楚卡在哪里，教师如何把问题转化为下一次讲解。流程示例独立于实际系统运行。"
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "igcse-maths",
@@ -127,7 +130,8 @@
         "story": [
           "数学教学同样需要持续积累与整理练习资源。我围绕 Edexcel IGCSE Mathematics B 建立了这个题库，把分散在试卷中的题目汇集起来。",
           "对我来说，开发的起点始终是课堂中的具体问题。我希望这些资源能为备课与练习安排提供更顺手的入口。"
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "edexcel-maths",
@@ -142,7 +146,8 @@
         "story": [
           "从 IGCSE 到 A-Level，数学学习的深度与练习需求也在变化。这个项目延续了我用网站组织教学资源的尝试，聚焦 Edexcel A-Level 数学。",
           "我把这些项目看作教学与技术之间的连接：先发现课堂中的需求，再尝试把想法做成可使用的工具。"
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "esat",
@@ -197,34 +202,36 @@
           "note": "这是使用流程示例，不包含真实学生记录。题目与解析来源各有标记；部分题目的解析仍在补充。",
           "foot": "在线平台暂时下线。本页保留使用流程介绍，不记录作答；重新上线安排待定。",
           "images": []
-        }
+        },
+        "category": "learning"
       },
       {
         "id": "virtual-lab",
-        "title": "3D 伏安法虚拟实验室",
-        "kicker": "交互实验 · 接线、读表与数据分析",
-        "summary": "在浏览器中连接电路、调节滑动变阻器、读取指针电表，再用自己的记录绘制 U–I 图线。",
+        "title": "Qi Lab 三维实验平台",
+        "kicker": "交互实验 · 从接线到观察与测量",
+        "summary": "在三维实验台上练习器材操作、接线、读表和记录。Qi Lab 正扩展电学、光学与波动实验，本站先提供既有伏安法样本。",
         "url": "/lab/resistance/?lang=zh",
         "features": [
-          "自由接线，移动和旋转实验器材",
+          "电学、光学与波动实验台按教学任务逐步开发",
+          "本站伏安法样本支持自由接线与器材摆放",
           "调节滑动变阻器，选择电流表与电压表量程",
-          "并排查看两块表盘，手动录入和更正测量值",
-          "绘制 U–I 图线，由拟合斜率求出电阻",
-          "对短路、反接和断线给出明确提示"
+          "并排读表，手动录入、更正测量值并解释图线",
+          "对短路、反接和断线给出提示"
         ],
         "story": [
-          "一次伏安法实验不只有最后的计算。接线、选择量程、读表和记录，都是需要亲自练习的步骤。我把这些环节放进同一个可操作的虚拟实验台。",
-          "界面保留手动读表与记录，让图线从使用者输入的数据中产生。这个项目关注的是如何把物理模型、实验操作和数据解释连成一个完整过程。"
+          "Qi Lab 围绕 CAIE 9702 的实验操作与学习流程开发，把器材、接线、读表、记录和数据解释放在可操作的三维实验台上。源项目已扩展电学、光学与波动实验，各实验的试用状态分别保留。",
+          "本站仍提供既有的伏安法测电阻样本。它保留手动读表与记录，让图线从使用者输入的数据中产生；新增光学、驻波等实验尚未接入这个入口。",
+          "虚拟实验用于辅助理解和操作练习，模型检查、软件操作、实物预演与课堂使用分别验证。当前开发优先台式机与笔记本。"
         ],
         "highlight": true,
-        "status": "交互原型 · 理想直流模型",
-        "accessNote": "在本站直接打开实验。建议使用电脑；手机可横屏操作。实验记录仅保留在当前页面，刷新或离开会清空。",
+        "status": "三维平台持续开发 · 本站可体验既有伏安法样本",
+        "accessNote": "本站入口为既有伏安法测电阻版本，尚不包含 Qi Lab 新增实验。建议使用电脑；记录仅保留在当前页面，刷新或离开会清空。",
         "cover": {
           "file": "virtual-lab-wiring.jpg",
           "alt": "实际界面：连接电源、开关、定值电阻、电表和滑动变阻器。"
         },
         "case": {
-          "label": "案例 / 从接线到图线",
+          "label": "既有样本 / 伏安法测电阻",
           "title": "亲手完成测量，让数据给出电阻。",
           "cards": [
             [
@@ -254,7 +261,7 @@
               1323
             ]
           ],
-          "note": "2026 年 10 月的本地产品截图。图中记录来自功能验证中的模拟操作，不是学生实验数据。",
+          "note": "2026 年 10 月伏安法样本的产品截图，仅对应本站现有入口，不代表 Qi Lab 最新全平台。图中记录来自模拟操作，不是学生实验数据。",
           "steps": [
             [
               "连接电路",
@@ -271,7 +278,8 @@
           ],
           "foot": "采用恒温、理想直流模型的交互原型。虚拟操作用于辅助学习；实验记录仅保留在当前页面，刷新或离开会清空。"
         },
-        "actionLabel": "进入 3D 实验"
+        "actionLabel": "体验伏安法样本",
+        "category": "learning"
       },
       {
         "id": "teaching-design",
@@ -289,7 +297,7 @@
           "学生会代入 F = ma，并不一定能判断该把哪些力放进方程。我把这节课的重点放在建模：先选定研究对象，只画作用在它身上的真实外力，再选正方向、列方程并解释结果。",
           "题纸从“匀速是否需要合力”与第三定律力对开始，接着比较撤去拉力前后的箱子，再用悬挂物和退出题检查迁移。教师教案明确了何时示范、何时让学生独立完成，以及如何根据错误回到相应步骤。"
         ],
-        "highlight": true,
+        "highlight": false,
         "status": "待试教课例",
         "accessNote": "下方可下载学生题纸、独立解答与教师教案；先尝试作答，再核对思路。",
         "cover": {
@@ -352,7 +360,8 @@
             "label": "教师教案 · 中文 · 3页"
           }
         ],
-        "sampleNote": "先完成学生题纸，再打开解答。教师教案为中文，解答含英文解释示例。题纸末页另列可选官方课后题的出处，本站不附该原卷。"
+        "sampleNote": "先完成学生题纸，再打开解答。教师教案为中文，解答含英文解释示例。题纸末页另列可选官方课后题的出处，本站不附该原卷。",
+        "category": "learning"
       },
       {
         "id": "prosperity-road",
@@ -371,7 +380,7 @@
           "价格下降之后，居民就一定能买到足够的面包吗？我把这类经济学问题放进一个可以反复尝试的城镇情境，让政策选择带来可观察的变化。",
           "游戏先让玩家看局势、做决定、听取世界的回应；想深入时，再打开供需图、账目和同季政策对照。《烟囱与河流》进一步把环境损害与生产目标放进同一组取舍。"
         ],
-        "highlight": true,
+        "highlight": false,
         "status": "独立游戏",
         "accessNote": "本页展示实际游戏界面与教学思路。在线试玩暂不可用。",
         "cover": {
@@ -426,7 +435,486 @@
           ],
           "foot": "游戏数值来自透明的模型假设，用于讨论经济机制，不是现实预测。学习效果仍需通过实际试玩与教学反馈评估。"
         },
-        "actionLabel": "打开游戏"
+        "actionLabel": "打开游戏",
+        "category": "learning"
+      },
+      {
+        "id": "physics-learning-platform",
+        "category": "learning",
+        "title": "物理一站式学习平台",
+        "kicker": "学习平台 · 讲解、练习与反馈",
+        "summary": "把讲解视频、随讲阅读、练习反馈与交互实验连成一条学习路径，从看懂例题走向独立解释与作答。",
+        "url": null,
+        "features": [
+          "讲解、字幕与随讲阅读围绕同一学习目标组织",
+          "英文题目配可展开的中文翻译和提示",
+          "对常见错误给出具体解释，支持订正后再试",
+          "将二维观察、三维操作与纸笔任务相互关联",
+          "用新的图像或条件检查独立作答"
+        ],
+        "story": [
+          "一次学习不应该在视频结束时停止。我希望学生能从讲解进入观察和练习，在具体反馈后再换一道题，检验自己是否真正理解。",
+          "首个课程面向 Cambridge 9702 AS 物理，采用 2027 考试对应的 2025–2027 syllabus Version 2。课程把英文题目、中文解释、随讲阅读和二维、三维实验放在相互关联的位置。",
+          "课程和界面目前供本机教师试用。逐讲内容审阅、教师采用与学生独立学习效果分别核对；当前试用不代表完整课程已经公开。"
+        ],
+        "highlight": true,
+        "status": "本机教师试用版 · 公开样章筹备中",
+        "accessNote": "本页介绍课程设计与样章流程。完整平台仍在本机教师试用，公开体验入口尚未开放。",
+        "cover": {
+          "file": "portfolio-learning.svg",
+          "alt": "学习路径示意图：讲解、阅读、练习、反馈与独立作答。"
+        },
+        "case": {
+          "label": "学习平台 · 讲解、练习与反馈",
+          "title": "从条纹图读出间距：一讲怎样走到独立作答。",
+          "cards": [
+            [
+              "一个明确目标",
+              "以 CH13 L06 为例，学生要从条纹图正确数出间隔、读出距离，并解释自己的处理。"
+            ],
+            [
+              "几种学习方式",
+              "讲解、图上观察、阅读和随练指向同一个动作。需要时展开中文解释或提示。"
+            ],
+            [
+              "检查理解",
+              "换一张图，减少帮助，再让学生独立读数和说明理由。真实学生的表现需要另外收集。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-learning.svg",
+              "学习路径示意图：讲解、阅读、练习、反馈与独立作答。",
+              1265,
+              712
+            ]
+          ],
+          "note": "示意图说明课程组织方式；它不是学生成绩图，也不代表教学效果已经验证。",
+          "steps": [
+            [
+              "先看清图",
+              "辨认亮纹、间隔和标尺，先说明题目给出了什么，再决定怎样读图。"
+            ],
+            [
+              "带着反馈练",
+              "在同一学习目标下尝试读数，对照错误反馈订正，再回看需要的解释。"
+            ],
+            [
+              "换图再解释",
+              "在新的条纹图上独立完成读数，用单位和文字说明结果。"
+            ]
+          ],
+          "foot": "当前进度主要保存在浏览器本地。统一学生账户和跨设备学习档案尚未作为已完成能力提供。"
+        }
+      },
+      {
+        "id": "konigsberg",
+        "category": "film",
+        "title": "柯尼斯堡的基尔霍夫",
+        "kicker": "科学与人文影像 · 从电路走进一座城",
+        "summary": "从一道电流分配题出发，沿着基尔霍夫的名字走进柯尼斯堡，连接科学人物、七桥、旧地图与城市历史。",
+        "url": null,
+        "features": [
+          "以课堂中的电路问题作为叙事起点",
+          "把科学人物放回城市与时代中理解",
+          "用七桥和地图连接抽象问题与真实空间",
+          "区分科学解释、历史材料与叙事重绘"
+        ],
+        "story": [
+          "黑板上画一个电路节点：3 A 流入，一路流出 1 A，另一路是多少？这个熟悉的课堂问题，把故事带到基尔霍夫出生的城市。",
+          "旧地图上的柯尼斯堡与今天的加里宁格勒落在同一个位置。影片沿着河流、七桥、科学人物与地图变化，追问城市的名字和边界如何改变。",
+          "作品采用中文讲述。短片分集已有投稿记录，长片仍在修订；本页先呈现选题与叙事结构。"
+        ],
+        "highlight": true,
+        "status": "分集有投稿记录 · 本页先介绍创作",
+        "accessNote": "中文讲述与字幕。公开分集的观看入口将按实际可访问版本补入；本页不提供长片草稿播放。",
+        "cover": {
+          "file": "portfolio-konigsberg.svg",
+          "alt": "科学与城市史概念插图：电路节点、桥与城市地图。"
+        },
+        "case": {
+          "label": "科学与人文影像 · 从电路走进一座城",
+          "title": "一个课堂问题，可以带我们走多远？",
+          "cards": [
+            [
+              "课堂起点",
+              "从电流守恒和一条缺失的支路读数，认识基尔霍夫这个名字。"
+            ],
+            [
+              "城市线索",
+              "沿着河流、桥梁和旧地图，认识科学人物生活的空间。"
+            ],
+            [
+              "历史问题",
+              "比较旧地名与今天的城市，追问战争、居民和边界变化。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-konigsberg.svg",
+              "科学与城市史概念插图：电路节点、桥与城市地图。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图为选题概念插图。分集投稿与长片修订是不同状态，不表示全部版本均已公开。",
+          "steps": [
+            [
+              "从电路提问",
+              "先解决眼前的电流问题，再问：提出这些定律的人来自哪里？"
+            ],
+            [
+              "沿地图寻找",
+              "把科学人物、七桥问题和城市位置放进同一幅叙事地图。"
+            ],
+            [
+              "回到今天",
+              "对照今天的地名和边界，分清科学史、城市史与创作中的讲述。"
+            ]
+          ],
+          "foot": "七桥问题与基尔霍夫定律在片中承担不同线索，分别解释其科学背景。"
+        }
+      },
+      {
+        "id": "jianan-letters",
+        "category": "stories",
+        "title": "建安家书",
+        "kicker": "漫画 · 以人物视角重读三国",
+        "summary": "从吕玲绮的视角进入三国故事，在家书、日常与人物选择之间，把熟悉的历史重新讲成可以细读的漫画。",
+        "url": null,
+        "features": [
+          "以吕玲绮为中心组织人物关系与叙事",
+          "用连续漫画和对白讲述人物选择",
+          "通过家书与日常细节串联历史事件",
+          "在后记中区分史料、小说与原创改编"
+        ],
+        "story": [
+          "《建安家书》以吕玲绮为主角，把读者带进熟悉人物的家庭、关系和选择。历史中的大事，也会落在一封信、一顿饭和一次等待里。",
+          "项目把漫画、对白和史料后记相互关联。改编时区分史书记录、演义情节和原创设定，让故事之外仍有可追查的阅读线索。",
+          "目前已有多话漫画试读。本站先介绍系列与创作方式，连续试读页将从选定版本中整理；旧有声试片与新版漫画分别处理。"
+        ],
+        "highlight": true,
+        "status": "多话漫画试读已制作 · 公开选篇筹备中",
+        "accessNote": "中文漫画。本页为系列介绍；连续试读页与有声片段尚未在本站开放。",
+        "cover": {
+          "file": "portfolio-jianan.svg",
+          "alt": "《建安家书》系列概念插图：书信与连环画格。"
+        },
+        "case": {
+          "label": "漫画 · 以人物视角重读三国",
+          "title": "把大时代，写进人物的家书。",
+          "cards": [
+            [
+              "人物视角",
+              "以吕玲绮为主角，先让读者看见她关心谁、等待什么，再进入更大的事件。"
+            ],
+            [
+              "漫画表达",
+              "通过场景、对白与留白展开关系，保留可以停下来细读的节奏。"
+            ],
+            [
+              "史料后记",
+              "把史书、演义与原创设定分开说明，给感兴趣的读者继续查读的线索。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-jianan.svg",
+              "《建安家书》系列概念插图：书信与连环画格。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图是系列概念插图，非正式漫画封面或连续试读页。",
+          "steps": [
+            [
+              "走进一场戏",
+              "先从人物当下的处境、对话和行动认识这段故事。"
+            ],
+            [
+              "读懂一次选择",
+              "沿着画格理解人物为什么留下、离开、等待或写信。"
+            ],
+            [
+              "再读后记",
+              "回看哪些内容有史料依据，哪些属于小说和漫画的创作。"
+            ]
+          ],
+          "foot": "历史改编与原创剧情分别说明；旧有声版不作为当前漫画对白的完整对应版本。"
+        }
+      },
+      {
+        "id": "matachiro",
+        "category": "stories",
+        "title": "又七郎天下记",
+        "kicker": "有声漫剧 · 漫画、声音与史实后记",
+        "summary": "跟随岛津家久从萨摩走向京都，在人物的乡音、书信与相遇中，讲一个可以读、可以听的战国故事。",
+        "url": null,
+        "features": [
+          "连续漫画与有声表演对应同一场景",
+          "用人物乡音与语气区分角色和成长",
+          "日记、书信与地方材料进入史实后记",
+          "区分历史线索与架空或演义场面"
+        ],
+        "story": [
+          "又七郎是岛津家久。故事从旅途与相遇展开，把宏大的战国叙事放回一句招呼、一碗饭和一封信里。",
+          "项目将连续漫画、角色表演和史实后记组织在同一系列中。人物可以带着不同的声音说话，片尾再把戏中的情节放回日记、书信与地方材料。",
+          "目前前六话已有本地样片。配音听审和实际播放体验仍在核对，本站先介绍系列；后续情节不计作已完成影片。"
+        ],
+        "highlight": true,
+        "status": "前六话本地样片 · 公开节选筹备中",
+        "accessNote": "中文有声漫画。本页为系列介绍；有声节选在完成听审后开放。",
+        "cover": {
+          "file": "portfolio-matachiro.svg",
+          "alt": "《又七郎天下记》系列概念插图：旅途、书信与有声漫画。"
+        },
+        "case": {
+          "label": "有声漫剧 · 漫画、声音与史实后记",
+          "title": "先听见人物，再沿着后记寻找历史。",
+          "cards": [
+            [
+              "故事入口",
+              "从萨摩出发，通过旅途和相遇认识又七郎及他身边的人。"
+            ],
+            [
+              "有声表达",
+              "漫画画格与角色对白相互配合，保留读者停下来观察与回听的空间。"
+            ],
+            [
+              "史实后记",
+              "在每话之后交代出处，并把可考材料与创作情节分开。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-matachiro.svg",
+              "《又七郎天下记》系列概念插图：旅途、书信与有声漫画。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图是系列概念插图。当前六话样片与后续剧本分别记录，尚未开放整部连载。",
+          "steps": [
+            [
+              "读一段相遇",
+              "从画格中的人物、动作和对白进入故事，不先堆砌年代与名词。"
+            ],
+            [
+              "听人物说话",
+              "公开有声版完成后，可结合漫画听角色语气与对话节奏。"
+            ],
+            [
+              "顺着出处查读",
+              "从后记回到日记、书信和地方材料，比较史料与剧情。"
+            ]
+          ],
+          "foot": "乡音与人物对话属于创作表达；史实后记另行注明出处与虚构范围。"
+        }
+      },
+      {
+        "id": "reborn-mary",
+        "category": "stories",
+        "title": "重生为玛丽",
+        "kicker": "架空历史短剧 · 勃艮第的另一种可能",
+        "summary": "以勃艮第的玛丽为中心，用重生与改写命运的设定，展开关于家庭、继承、权力和选择的短剧。",
+        "url": null,
+        "features": [
+          "明确标注重生与架空历史设定",
+          "用家庭与人物关系推动权力和继承故事",
+          "人物造型随年龄、身份和场景发展",
+          "结合分镜、角色配音与短剧节奏进行创作"
+        ],
+        "story": [
+          "如果一个人带着对未来的认识进入历史，她能改变什么，又必须为自己的选择付出什么？《重生为玛丽》从这个架空设定展开。",
+          "故事围绕勃艮第的玛丽及其家人与同伴，通过人物关系、对白和地图呈现继承与权力的变化。它是历史题材创作，并非历史纪录片。",
+          "项目已有内部样片，剧本与人物表演持续修订。本站先介绍系列设定与创作方向，公开预告将采用确认后的统一版本。"
+        ],
+        "highlight": true,
+        "status": "内部样片修订中 · 公开预告筹备中",
+        "accessNote": "中文短剧。本页为系列介绍；预告与分集观看入口尚未开放。",
+        "cover": {
+          "file": "portfolio-mary.svg",
+          "alt": "《重生为玛丽》概念插图：王冠、盾徽与不同选择。"
+        },
+        "case": {
+          "label": "架空历史短剧 · 勃艮第的另一种可能",
+          "title": "已知的历史，遇上人物自己的选择。",
+          "cards": [
+            [
+              "架空前提",
+              "以重生设定提出另一种可能，不将改写后的情节当作史实。"
+            ],
+            [
+              "人物关系",
+              "把家人、同伴和政治选择放在具体场景中，让对白推动故事。"
+            ],
+            [
+              "系列表达",
+              "通过年龄变化、服饰、地图与角色声音保持长线叙事的连续性。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-mary.svg",
+              "《重生为玛丽》概念插图：王冠、盾徽与不同选择。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图为概念插图，不代表已选定的正式人物图或预告画面。",
+          "steps": [
+            [
+              "认识主角",
+              "从玛丽的处境和她知道的事情出发，理解故事的架空前提。"
+            ],
+            [
+              "跟随选择",
+              "看人物怎样面对家庭、婚姻、继承与权力之间的牵连。"
+            ],
+            [
+              "回看分歧",
+              "把剧情走向与历史背景分开，理解哪些变化源于创作设定。"
+            ]
+          ],
+          "foot": "故事属于架空历史创作；公开版本会与采用的剧本和配音保持一致。"
+        }
+      },
+      {
+        "id": "science-humanities",
+        "category": "film",
+        "title": "科学与人文影像系列",
+        "kicker": "科学史与人文视频 · 从问题进入时代",
+        "summary": "从开普勒、万有引力与彗星，到金星凌日，把科学问题放回人物、地图和时代里，用影像串起知识与历史。",
+        "url": null,
+        "features": [
+          "从一个可以追问的科学或历史问题开场",
+          "用地图、时间线与原创图示帮助理解",
+          "把人物故事与科学解释相互联系",
+          "区分文献依据、历史推断与叙事改编"
+        ],
+        "story": [
+          "科学发现并不只发生在公式之间。观测、人物、仪器、地理和时代背景，都会改变我们理解一个问题的方式。",
+          "这个系列以具体疑问为起点，沿着原始线索、图示与地图讲述科学史和人文故事。目前已开展开普勒与汶岛、万有引力与彗星、金星凌日等题材。",
+          "现有影片处于样片审阅与选材阶段。本页呈现系列方向，课程中的知识讲解仍在学习平台内组织。"
+        ],
+        "highlight": false,
+        "status": "多部审核样片 · 公开选片筹备中",
+        "accessNote": "中文科学史与人文影像。本页介绍制作中的题材，完整影片在选定公开版本后提供。",
+        "cover": {
+          "file": "portfolio-science.svg",
+          "alt": "科学与人文影像概念插图：轨道、观测与时间线。"
+        },
+        "case": {
+          "label": "科学史与人文视频 · 从问题进入时代",
+          "title": "让一个问题，带出人物与时代。",
+          "cards": [
+            [
+              "开普勒与汶岛",
+              "从行星运动的线索进入观测、人物与岛屿的故事。"
+            ],
+            [
+              "万有引力与彗星",
+              "沿着引力与天体运动，把熟悉的公式放回科学问题中。"
+            ],
+            [
+              "金星凌日",
+              "从一种少见的天象出发，串起观测、测量与科学探索。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-science.svg",
+              "科学与人文影像概念插图：轨道、观测与时间线。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图为系列概念插图。各影片的内容审阅与公开状态分别确认。",
+          "steps": [
+            [
+              "先提出疑问",
+              "让观众知道这部影片要回答什么，以及它与熟悉的知识有什么联系。"
+            ],
+            [
+              "跟随图与材料",
+              "用地图、示意和文献线索逐步推进，交代解释所依赖的条件。"
+            ],
+            [
+              "带着问题离开",
+              "在片尾回到开场，并保留可以继续查读的出处与未解问题。"
+            ]
+          ],
+          "foot": "本系列为作者创作，既不是完整课程，也不以历史剧情代替科学依据。"
+        }
+      },
+      {
+        "id": "everyday-science",
+        "category": "film",
+        "title": "日常科学短视频",
+        "kicker": "日常科普 · 从身边的疑问出发",
+        "summary": "十二月的上海为什么还有蚊子？从眼前的观察提出猜测，查论文、看数据，再回头检验自己的解释。",
+        "url": "https://www.douyin.com/video/7716248876306533682",
+        "features": [
+          "用第一人称日常观察提出具体疑问",
+          "比较不同猜测与它们需要的证据",
+          "交代数据年份、环境条件和适用限制",
+          "在字幕与片尾保留可追查的科学出处"
+        ],
+        "story": [
+          "我想从日常里那些让人停一下的问题出发：眼前发生了什么？有哪些可能的解释？又能用什么材料把它们分开？",
+          "首期《十二月的上海，蚊子是哪儿来的？》从冬日见到蚊子的经历切入，比较温度、生命周期与越冬方式，用时间线和图示把猜测说清楚。",
+          "首期已有抖音与微信视频号发布记录。后续“上海回暖与厄尔尼诺”仍在选题核查，尚未作为已制作影片提供。"
+        ],
+        "highlight": false,
+        "status": "首期已发表 · 2026 年 12 月 7 日发布记录",
+        "accessNote": "首期采用中文讲述与中文字幕，观看入口前往抖音；也已发表于微信视频号。第三方平台可能要求使用其应用或登录。",
+        "cover": {
+          "file": "portfolio-everyday.svg",
+          "alt": "日常科学概念插图：蚊子与城市轮廓。"
+        },
+        "case": {
+          "label": "日常科普 · 从身边的疑问出发",
+          "title": "十二月的上海，蚊子是哪儿来的？",
+          "cards": [
+            [
+              "从观察提问",
+              "冬天看见蚊子，是最近变暖后才长出来的，还是已经活了很久？"
+            ],
+            [
+              "把时间算清",
+              "区分从羽化开始计算的成蚊寿命与不同的越冬方式，比较解释需要的时间。"
+            ],
+            [
+              "检验猜测",
+              "查阅调查与研究，说明地点、年份和条件，不把一次见闻直接当作普遍结论。"
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-everyday.svg",
+              "日常科学概念插图：蚊子与城市轮廓。",
+              1265,
+              712
+            ]
+          ],
+          "note": "本图为选题概念插图。首期发布状态依据 2026 年 12 月 7 日双平台发布记录；本页不包含样片审阅版本。",
+          "steps": [
+            [
+              "说出第一猜测",
+              "先承认自己直觉上怎样解释，再把需要查证的条件列出来。"
+            ],
+            [
+              "比较几种可能",
+              "沿着生命周期与温度变化，检查每一种解释能否对上时间。"
+            ],
+            [
+              "回到身边观察",
+              "带着材料重新看眼前的蚊子，并保留不同条件下可能变化的结论。"
+            ]
+          ],
+          "foot": "影片注明本人声音合成、街景示意及图表来源。后续选题与已发表影片分别标明。"
+        },
+        "actionLabel": "观看首期"
       }
     ],
     "teachingExample": {
@@ -866,6 +1354,35 @@
     "teachingOverview": {
       "title": "让一个好问题，走进课堂。",
       "intro": "从物理直觉到清晰的解释，把任务、讲解和反馈连接起来。这里有一份完整课例，也有可以亲手操作的十分钟学习活动。"
+    },
+    "portfolio": {
+      "title": "作品与项目",
+      "intro": "从课堂里的问题，到科学与历史中的故事。按方向探索学习工具、影像与叙事创作。",
+      "categories": [
+        {
+          "id": "learning",
+          "title": "学习与教学",
+          "intro": "把讲解、练习、实验与反馈连成学习路径，也为教师提供备课与选题工具。"
+        },
+        {
+          "id": "film",
+          "title": "科学与人文影像",
+          "intro": "从身边的疑问到科学史与城市史，用图示、地图与讲述追问来龙去脉。"
+        },
+        {
+          "id": "stories",
+          "title": "漫画与剧情创作",
+          "intro": "用漫画、有声漫剧和短剧写人物的选择，分清史料、改编与架空设定。"
+        }
+      ],
+      "featuredIds": [
+        "physics-learning-platform",
+        "virtual-lab",
+        "konigsberg",
+        "jianan-letters",
+        "matachiro",
+        "reborn-mary"
+      ]
     }
   },
   "en": {
@@ -873,7 +1390,8 @@
       "intro": "I'm Bingkun Qi, a science teacher at an international school, teaching physics, mathematics and advanced mathematics.",
       "paragraphs": [
         "My studies and research have taken me to Fudan University, CUNY, Peking University and EPFL, with a research focus on non-Hermitian photonics. I also hold a Master of Engineering, Computing and Technology from Arizona State University.",
-        "From physics research to the classroom, I enjoy breaking complex problems into steps that people can understand and explore. I am also experimenting with AI-assisted development, turning everyday teaching needs into question banks and practice websites."
+        "From physics research to the classroom, I enjoy breaking complex problems into steps that people can understand and explore. I am also experimenting with AI-assisted development, turning everyday teaching needs into question banks and practice websites.",
+        "Beyond the classroom, I use comics, voiced stories and short films to explore science and history. From everyday observations to character-driven stories, I want curiosity to take forms people can read, watch and discuss."
       ],
       "teaching": [
         "Physics, mathematics and advanced mathematics in an international school",
@@ -964,7 +1482,8 @@
         "story": [
           "Preparing practice on one concept often means searching across several papers. I organise questions by stage, topic and subtopic so filtering, selection and print settings form one continuous preparation workflow.",
           "This case focuses on AS; the original application also includes A2 material. The screenshots show AS filters and a waves selection, not student responses."
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "student-feedback",
@@ -980,7 +1499,8 @@
         "story": [
           "Questions from a lesson need a clear place to be expressed. This project separates teacher and student sign-in and provides Chinese and English interfaces for everyday teaching feedback.",
           "A fictional lesson on waves illustrates the communication problem: how a student can express a precise difficulty, and how a teacher might turn it into the next explanation. The illustrative workflow runs independently of the live system."
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "igcse-maths",
@@ -996,7 +1516,8 @@
         "story": [
           "Teaching mathematics also involves steadily collecting and organising practice resources. I built this question bank around Edexcel IGCSE Mathematics B to bring questions from different papers together.",
           "For me, development starts with a concrete classroom need. My aim is to make these resources easier to approach when planning lessons and practice."
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "edexcel-maths",
@@ -1011,7 +1532,8 @@
         "story": [
           "Moving from IGCSE to A-Level changes both the depth of mathematics and the practice students need. This project continues my exploration of organising teaching resources online, with a focus on Edexcel A-Level mathematics.",
           "I see these projects as a connection between teaching and technology: identify a classroom need, then try to turn the idea into a usable tool."
-        ]
+        ],
+        "category": "learning"
       },
       {
         "id": "esat",
@@ -1066,34 +1588,36 @@
           "note": "This walkthrough contains no real student records. Questions and explanations carry source labels; explanations are still being added for some questions.",
           "foot": "The online platform is temporarily offline. This page retains the workflow overview and does not record answers; relaunch plans are to be confirmed.",
           "images": []
-        }
+        },
+        "category": "learning"
       },
       {
         "id": "virtual-lab",
-        "title": "3D Virtual Resistance Lab",
-        "kicker": "INTERACTIVE EXPERIMENT · WIRING, READING & ANALYSIS",
-        "summary": "Wire a circuit in the browser, adjust a rheostat, read analogue meters, and build a voltage–current graph from your own recorded measurements.",
+        "title": "Qi Lab · 3D physics experiments",
+        "kicker": "INTERACTIVE EXPERIMENTS · WIRING, OBSERVATION & MEASUREMENT",
+        "summary": "Practise apparatus handling, wiring, scale reading and recording on a 3D bench. Qi Lab is expanding across electricity, optics and waves; this site offers the existing resistance sample.",
         "url": "/lab/resistance/?lang=en",
         "features": [
-          "Wire the circuit and move or rotate the apparatus",
-          "Adjust the rheostat and select ammeter and voltmeter ranges",
-          "Read both meter faces together; enter and correct measurements by hand",
-          "Plot voltage against current and find resistance from the fitted gradient",
-          "Receive clear feedback on short circuits, reversed connections and disconnected leads"
+          "Electricity, optics and wave benches developed around teaching tasks",
+          "Free wiring and apparatus placement in the resistance sample on this site",
+          "Rheostat adjustment and ammeter and voltmeter range selection",
+          "Dual-meter reading, manual records, corrections and graph interpretation",
+          "Feedback on short circuits, reversed connections and disconnected leads"
         ],
         "story": [
-          "A resistance experiment involves more than a final calculation. Wiring, selecting ranges, reading scales and recording results all need practice. This virtual bench brings those steps into one working environment.",
-          "Measurements remain manual, and the graph is built from the values the user enters. The project connects a physical model with experimental actions and the interpretation of data."
+          "Qi Lab develops experiments around CAIE 9702 practical actions and learning tasks. Apparatus, wiring, readings, records and interpretation meet on an interactive 3D bench. The source project now includes electricity, optics and waves, with trial status recorded separately for each experiment.",
+          "This site retains the existing resistance sample. It keeps scale reading and recording manual, building a graph from values entered by the user. Newer optics and standing-wave experiments are not included in this entry.",
+          "Virtual experiments support understanding and practice. Model checks, software operation, physical preflights and classroom use are separate forms of validation. Current development prioritises desktops and laptops."
         ],
         "highlight": true,
-        "status": "Interactive prototype · Ideal DC model",
-        "accessNote": "Open the experiment on this site. A computer is recommended; phones can use landscape mode. Records last only for this page session and are cleared on reload or exit.",
+        "status": "Platform in development · Existing resistance sample available here",
+        "accessNote": "This site opens the existing resistance experiment, not the newer Qi Lab experiments. A computer is recommended. Records last only for this page session and clear on reload or exit.",
         "cover": {
           "file": "virtual-lab-wiring.jpg",
           "alt": "Actual interface: connecting the supply, switch, resistor, meters and rheostat."
         },
         "case": {
-          "label": "CASE / FROM CIRCUIT TO GRAPH",
+          "label": "EXISTING SAMPLE / MEASURING RESISTANCE",
           "title": "Make the measurements. Let the data reveal the resistance.",
           "cards": [
             [
@@ -1123,7 +1647,7 @@
               1323
             ]
           ],
-          "note": "Local product screenshots from October 2026. The records shown are simulated measurements used for functional checks, not student experiment data.",
+          "note": "Product screenshots from the October 2026 resistance sample, corresponding to this site’s existing entry rather than the latest full Qi Lab platform. Records are simulated measurements, not student data.",
           "steps": [
             [
               "Connect the circuit",
@@ -1140,7 +1664,8 @@
           ],
           "foot": "An interactive prototype using a constant-temperature, ideal DC model. It supports practical learning; records are cleared on reload or exit."
         },
-        "actionLabel": "Enter the 3D lab"
+        "actionLabel": "Try the resistance sample",
+        "category": "learning"
       },
       {
         "id": "teaching-design",
@@ -1158,7 +1683,7 @@
           "Substituting into F = ma does not by itself show that a student knows which forces belong in the equation. This lesson starts with modelling: choose the object, draw the external forces acting on it, define a positive direction, then write and interpret the equation.",
           "Short questions on constant velocity and third-law pairs lead into a worked crate example. Students then compare the forces before and after a rope is released, apply the model to a suspended load, and attempt an exit ticket independently. The teacher plan specifies when to model, when to step back, and how to use an error to revisit the relevant step."
         ],
-        "highlight": true,
+        "highlight": false,
         "status": "Ready for classroom trials",
         "accessNote": "Download the worksheet, separate solutions and teacher plan below. Attempt the questions before checking the reasoning.",
         "cover": {
@@ -1221,7 +1746,8 @@
             "label": "Teacher plan · Chinese · 3 pages"
           }
         ],
-        "sampleNote": "Try the worksheet before opening the solutions. The teacher plan is in Chinese; the solutions include English model explanations. The worksheet’s last page references optional official homework; that examination paper is not included."
+        "sampleNote": "Try the worksheet before opening the solutions. The teacher plan is in Chinese; the solutions include English model explanations. The worksheet’s last page references optional official homework; that examination paper is not included.",
+        "category": "learning"
       },
       {
         "id": "prosperity-road",
@@ -1240,7 +1766,7 @@
           "If prices fall, will residents necessarily be able to buy enough bread? I turned questions like this into a town simulation where players can try policies and observe the consequences.",
           "The game begins with a situation, a decision and a response from the world. Supply-and-demand diagrams, accounts and same-quarter comparisons are available when the player wants more detail. Smokestacks and the River extends the approach to trade-offs between production and environmental damage."
         ],
-        "highlight": true,
+        "highlight": false,
         "status": "Standalone game",
         "accessNote": "This page presents the working game and its teaching ideas. Online play is temporarily unavailable.",
         "cover": {
@@ -1295,7 +1821,486 @@
           ],
           "foot": "Transparent model assumptions support discussion of economic mechanisms; the outcomes are not real-world forecasts. Learning effects still require evaluation through student trials and teaching feedback."
         },
-        "actionLabel": "Open game"
+        "actionLabel": "Open game",
+        "category": "learning"
+      },
+      {
+        "id": "physics-learning-platform",
+        "category": "learning",
+        "title": "An integrated physics learning platform",
+        "kicker": "LEARNING PLATFORM · EXPLANATION, PRACTICE & FEEDBACK",
+        "summary": "Connect explanations, companion reading, practice feedback and interactive experiments, helping students move from following an example to explaining and answering independently.",
+        "url": null,
+        "features": [
+          "Explanations, captions and reading share a clear learning goal",
+          "English questions with expandable Chinese translations and hints",
+          "Specific feedback on common errors, with opportunities to retry",
+          "Connections between 2D observation, 3D operation and paper tasks",
+          "New diagrams or conditions for checking independent answers"
+        ],
+        "story": [
+          "Learning should continue after a video ends. I want students to move into observation and practice, use specific feedback, and then try a different problem to check their understanding.",
+          "The first course covers Cambridge 9702 AS Physics for the 2027 examination, using syllabus 2025–2027 Version 2. English questions, Chinese explanations, companion reading and two- and three-dimensional experiments are organised around shared goals.",
+          "The course and interface are available for local teacher trials. Content review, teacher adoption and evidence of independent student learning remain separate checks; the complete course is not yet publicly available."
+        ],
+        "highlight": true,
+        "status": "Local teacher trial · Public sample in preparation",
+        "accessNote": "This page introduces the course design and sample learning flow. The full platform remains in local teacher trials; public access is not yet available.",
+        "cover": {
+          "file": "portfolio-learning.svg",
+          "alt": "Learning-path diagram: explanation, reading, practice, feedback and independent answers."
+        },
+        "case": {
+          "label": "LEARNING PLATFORM · EXPLANATION, PRACTICE & FEEDBACK",
+          "title": "Reading fringe spacing: from a worked example to an independent answer.",
+          "cards": [
+            [
+              "A specific goal",
+              "In CH13 L06, students count intervals on a fringe diagram, read a distance and explain their method."
+            ],
+            [
+              "Ways to learn",
+              "Explanation, observation, reading and practice address the same action. Students can expand Chinese support or hints when needed."
+            ],
+            [
+              "Checking understanding",
+              "Use a new diagram with less support and ask for an independent reading and explanation. Evidence from real students must be gathered separately."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-learning.svg",
+              "Learning-path diagram: explanation, reading, practice, feedback and independent answers.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a diagram of course organisation, not student performance data or evidence of validated learning gains.",
+          "steps": [
+            [
+              "Read the diagram",
+              "Identify bright fringes, intervals and the scale. Establish what is given before choosing a reading method."
+            ],
+            [
+              "Practise with feedback",
+              "Attempt the reading, use specific feedback to revise it, and revisit the explanation where needed."
+            ],
+            [
+              "Explain a new case",
+              "Read a different fringe diagram independently and justify the result with words and units."
+            ]
+          ],
+          "foot": "Progress currently stays mainly in the browser. Unified student accounts and cross-device learning records are not presented as completed features."
+        }
+      },
+      {
+        "id": "konigsberg",
+        "category": "film",
+        "title": "Kirchhoff in Königsberg",
+        "kicker": "SCIENCE & HUMANITIES FILM · FROM A CIRCUIT TO A CITY",
+        "summary": "Begin with a current-sharing question, follow Kirchhoff’s name to Königsberg, and connect scientific lives, seven bridges, old maps and the history of a city.",
+        "url": null,
+        "features": [
+          "A classroom circuit question as the starting point",
+          "Scientific lives situated in a city and its times",
+          "Bridges and maps linking abstract problems to real places",
+          "A distinction between explanation, historical sources and reconstructed scenes"
+        ],
+        "story": [
+          "A circuit node on the board: 3 A enters, one branch carries 1 A out. What leaves through the other branch? A familiar classroom question takes the story to the city where Kirchhoff was born.",
+          "Königsberg on an old map and Kaliningrad today occupy the same place. The film follows rivers, bridges, scientists and changing maps to ask how a city’s name and borders change.",
+          "The work uses Chinese narration. Short episodes have submission records, while the long film remains in revision. This page introduces the subject and narrative structure."
+        ],
+        "highlight": true,
+        "status": "Episode submission records · Project introduction",
+        "accessNote": "Chinese narration and captions. Public episode links will be added for confirmed accessible versions; the long-film draft is not played here.",
+        "cover": {
+          "file": "portfolio-konigsberg.svg",
+          "alt": "Science and city-history concept illustration: a circuit node, bridges and a map."
+        },
+        "case": {
+          "label": "SCIENCE & HUMANITIES FILM · FROM A CIRCUIT TO A CITY",
+          "title": "How far can a classroom question take us?",
+          "cards": [
+            [
+              "A classroom starting point",
+              "A missing branch current leads from charge conservation to the name Kirchhoff."
+            ],
+            [
+              "Clues in the city",
+              "Rivers, bridges and old maps place scientific lives in a physical setting."
+            ],
+            [
+              "Questions of history",
+              "Compare old names with the present city and ask about war, residents and changing borders."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-konigsberg.svg",
+              "Science and city-history concept illustration: a circuit node, bridges and a map.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a subject concept illustration. Short-episode submissions and revisions of the long film are separate states, not a claim that every version is public.",
+          "steps": [
+            [
+              "Start with a circuit",
+              "Solve the current question, then ask where the scientist behind these laws came from."
+            ],
+            [
+              "Follow the map",
+              "Bring scientists, the bridge problem and the city’s location into one narrative map."
+            ],
+            [
+              "Return to today",
+              "Compare present names and borders while distinguishing science, city history and narrative choices."
+            ]
+          ],
+          "foot": "The bridge problem and Kirchhoff’s laws provide different threads; each has its own scientific explanation."
+        }
+      },
+      {
+        "id": "jianan-letters",
+        "category": "stories",
+        "title": "Letters from Jian’an · 建安家书",
+        "kicker": "COMIC · A CHARACTER’S VIEW OF THE THREE KINGDOMS",
+        "summary": "Enter the Three Kingdoms through Lü Lingqi’s perspective, using letters, everyday life and personal choices to retell familiar history as a comic to read closely.",
+        "url": null,
+        "features": [
+          "Relationships and events organised through Lü Lingqi’s perspective",
+          "Continuous comic scenes and dialogue",
+          "Letters and everyday details connecting historical events",
+          "Notes distinguishing historical records, fiction and original adaptation"
+        ],
+        "story": [
+          "Letters from Jian’an centres on Lü Lingqi and the people around her. Events on a grand historical scale can also arrive as a letter, a shared meal or a long wait.",
+          "Comics, dialogue and source notes belong to the same project. Historical records, the novel and original inventions are distinguished so readers can follow the story back to its sources.",
+          "Several comic samples have been produced. This page introduces the series; a continuous reading selection will follow from the chosen edition. The older voiced sample is treated separately from the revised comic."
+        ],
+        "highlight": true,
+        "status": "Multiple comic samples produced · Public selection in preparation",
+        "accessNote": "A Chinese-language comic. This page introduces the series; reading pages and voiced excerpts are not yet available on this site.",
+        "cover": {
+          "file": "portfolio-jianan.svg",
+          "alt": "Letters from Jian’an series concept illustration: a letter and sequential comic panels."
+        },
+        "case": {
+          "label": "COMIC · A CHARACTER’S VIEW OF THE THREE KINGDOMS",
+          "title": "A large historical world, written into personal letters.",
+          "cards": [
+            [
+              "A character’s viewpoint",
+              "Begin with whom Lü Lingqi cares about and what she is waiting for, before entering larger events."
+            ],
+            [
+              "Comic storytelling",
+              "Scenes, dialogue and pauses develop relationships at a pace that allows close reading."
+            ],
+            [
+              "Source notes",
+              "Separate historical records, the novel and original invention, with paths for further reading."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-jianan.svg",
+              "Letters from Jian’an series concept illustration: a letter and sequential comic panels.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a series concept illustration, not a final comic cover or a reading excerpt.",
+          "steps": [
+            [
+              "Enter a scene",
+              "Meet the characters through their immediate situation, dialogue and actions."
+            ],
+            [
+              "Understand a choice",
+              "Follow the panels to see why someone stays, leaves, waits or writes."
+            ],
+            [
+              "Read the notes",
+              "Return to the sources and distinguish documented events from fictional adaptation."
+            ]
+          ],
+          "foot": "Historical adaptation and invented plot are identified separately. The older voiced version does not fully match the current comic dialogue."
+        }
+      },
+      {
+        "id": "matachiro",
+        "category": "stories",
+        "title": "Matashichirō’s Chronicle · 又七郎天下记",
+        "kicker": "VOICED COMIC · STORY, PERFORMANCE & HISTORICAL NOTES",
+        "summary": "Follow Shimazu Iehisa from Satsuma towards Kyoto, through voices, letters and encounters in a Sengoku story made to be read and heard.",
+        "url": null,
+        "features": [
+          "Sequential panels paired with character performances",
+          "Accents and delivery distinguishing characters and development",
+          "Diaries, letters and local sources in historical afterwords",
+          "Historical clues separated from invented or dramatised scenes"
+        ],
+        "story": [
+          "Matashichirō is Shimazu Iehisa. Travel and encounters bring a large Sengoku story back to a greeting, a bowl of rice and a letter.",
+          "Sequential comics, character performances and historical afterwords form one series. Distinct voices carry the dialogue; the afterword returns dramatic scenes to diaries, letters and local sources.",
+          "A local sample covers the first six episodes. Listening review and real playback experience are still being checked. This page introduces the series; later scripts are not counted as completed films."
+        ],
+        "highlight": true,
+        "status": "Six-episode local sample · Public excerpt in preparation",
+        "accessNote": "A Chinese-language voiced comic. This page introduces the series; audio excerpts will follow after listening review.",
+        "cover": {
+          "file": "portfolio-matachiro.svg",
+          "alt": "Matashichirō’s Chronicle series concept illustration: a journey, letters and voiced comic panels."
+        },
+        "case": {
+          "label": "VOICED COMIC · STORY, PERFORMANCE & HISTORICAL NOTES",
+          "title": "Hear the characters, then follow the notes back to history.",
+          "cards": [
+            [
+              "Enter the story",
+              "Travel from Satsuma and meet Matashichirō through his encounters with other people."
+            ],
+            [
+              "A voiced form",
+              "Comic panels and dialogue work together, leaving room to pause, look and listen again."
+            ],
+            [
+              "Historical afterwords",
+              "Each episode returns to sources and identifies the boundaries between evidence and invention."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-matachiro.svg",
+              "Matashichirō’s Chronicle series concept illustration: a journey, letters and voiced comic panels.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a series concept illustration. The six-episode sample and later scripts are separate stages; a complete public serial is not yet available.",
+          "steps": [
+            [
+              "Read an encounter",
+              "Enter through a character’s gesture, words and situation, before a list of dates and names."
+            ],
+            [
+              "Listen to the voices",
+              "The public voiced edition will pair the panels with character delivery and conversational rhythm."
+            ],
+            [
+              "Follow the sources",
+              "Use the afterword to compare the drama with diaries, letters and local records."
+            ]
+          ],
+          "foot": "Accents and character dialogue are creative choices. The historical notes identify sources and invented elements separately."
+        }
+      },
+      {
+        "id": "reborn-mary",
+        "category": "stories",
+        "title": "Reborn as Mary · 重生为玛丽",
+        "kicker": "ALTERNATE-HISTORY DRAMA · ANOTHER POSSIBILITY FOR BURGUNDY",
+        "summary": "A short-drama project centred on Mary of Burgundy, using a rebirth premise to explore family, inheritance, power and the consequences of choice.",
+        "url": null,
+        "features": [
+          "A clearly identified rebirth and alternate-history premise",
+          "Family relationships driving questions of power and inheritance",
+          "Character appearance developing with age, role and scene",
+          "Storyboards, character voices and short-drama pacing"
+        ],
+        "story": [
+          "What could someone change by entering the past with knowledge of the future, and what would their choices cost? Reborn as Mary begins with this alternate-history premise.",
+          "The story follows Mary of Burgundy, her family and companions. Relationships, dialogue and maps reveal changes in inheritance and power. It is historical fiction rather than a documentary.",
+          "Internal samples exist while scripts and character performances continue to develop. This page introduces the series; a public trailer will use a confirmed, consistent edition."
+        ],
+        "highlight": true,
+        "status": "Internal sample in revision · Public trailer in preparation",
+        "accessNote": "A Chinese-language short drama. This page introduces the series; a public trailer and episode links are not yet available.",
+        "cover": {
+          "file": "portfolio-mary.svg",
+          "alt": "Concept illustration for Reborn as Mary: a crown, a shield and different choices."
+        },
+        "case": {
+          "label": "ALTERNATE-HISTORY DRAMA · ANOTHER POSSIBILITY FOR BURGUNDY",
+          "title": "Known history meets choices the characters make for themselves.",
+          "cards": [
+            [
+              "An alternate premise",
+              "A rebirth scenario opens a different possibility without presenting the changed plot as historical fact."
+            ],
+            [
+              "Character relationships",
+              "Family, companions and political choices meet in specific scenes, with dialogue moving the story."
+            ],
+            [
+              "A serial form",
+              "Age, clothing, maps and character voices help maintain continuity across a longer narrative."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-mary.svg",
+              "Concept illustration for Reborn as Mary: a crown, a shield and different choices.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a concept illustration, not an approved character portrait or a frame from a selected trailer.",
+          "steps": [
+            [
+              "Meet the protagonist",
+              "Start with Mary’s situation and what she knows to understand the fictional premise."
+            ],
+            [
+              "Follow a choice",
+              "See how family, marriage, inheritance and power become entangled."
+            ],
+            [
+              "Review the divergence",
+              "Separate historical background from the changes introduced by the story."
+            ]
+          ],
+          "foot": "The story is alternate-history fiction. A public edition will use matching script, performance and video choices."
+        }
+      },
+      {
+        "id": "science-humanities",
+        "category": "film",
+        "title": "Science & humanities films",
+        "kicker": "SCIENCE HISTORY & HUMANITIES · QUESTIONS, PEOPLE & PLACES",
+        "summary": "From Kepler to gravity, comets and the transit of Venus, place scientific questions among people, maps and their times, connecting knowledge with history through film.",
+        "url": null,
+        "features": [
+          "A concrete scientific or historical question at the beginning",
+          "Maps, timelines and original explanatory diagrams",
+          "Connections between scientific explanations and people’s lives",
+          "A distinction between documents, inference and adaptation"
+        ],
+        "story": [
+          "Scientific discovery involves more than equations. Observations, people, instruments, geography and historical circumstances change how a question is understood.",
+          "This series starts with a specific question and follows sources, diagrams and maps through science and history. Current subjects include Kepler and the island of Ven, gravity and comets, and the transit of Venus.",
+          "Existing films remain in review and selection. This page presents the series direction; course instruction is organised separately within the learning platform."
+        ],
+        "highlight": false,
+        "status": "Several review samples · Public selection in preparation",
+        "accessNote": "Chinese-language science-history and humanities films. This page introduces work in progress; complete films will follow in selected public editions.",
+        "cover": {
+          "file": "portfolio-science.svg",
+          "alt": "Science and humanities film concept illustration: orbits, observation and a timeline."
+        },
+        "case": {
+          "label": "SCIENCE HISTORY & HUMANITIES · QUESTIONS, PEOPLE & PLACES",
+          "title": "Let a question lead to the people and their times.",
+          "cards": [
+            [
+              "Kepler and Ven",
+              "Enter a story of observations, people and an island through clues about planetary motion."
+            ],
+            [
+              "Gravity and comets",
+              "Follow celestial motion and place a familiar equation back among the questions it addresses."
+            ],
+            [
+              "The transit of Venus",
+              "Begin with an unusual sight in the sky, then connect observation, measurement and scientific exploration."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-science.svg",
+              "Science and humanities film concept illustration: orbits, observation and a timeline.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a series concept illustration. Each film’s review and public-release status is confirmed separately.",
+          "steps": [
+            [
+              "Pose the question",
+              "Establish what the film is trying to explain and how it connects to familiar knowledge."
+            ],
+            [
+              "Follow diagrams and sources",
+              "Use maps, models and source clues to move forward while stating relevant conditions."
+            ],
+            [
+              "Leave with another question",
+              "Return to the opening and keep sources and unresolved questions available for further reading."
+            ]
+          ],
+          "foot": "These are author-created films, not a complete course; historical scenes do not substitute for scientific evidence."
+        }
+      },
+      {
+        "id": "everyday-science",
+        "category": "film",
+        "title": "Everyday science shorts",
+        "kicker": "EVERYDAY SCIENCE · START WITH SOMETHING YOU NOTICE",
+        "summary": "Why are there mosquitoes in Shanghai in December? Begin with an observation, compare hypotheses, read research and return to the evidence behind an explanation.",
+        "url": "https://www.douyin.com/video/7716248876306533682",
+        "features": [
+          "First-person observation leading to a specific question",
+          "Comparison of hypotheses and the evidence each needs",
+          "Dates, environmental conditions and limits stated with data",
+          "Scientific sources retained in captions and end credits"
+        ],
+        "story": [
+          "I want to begin with everyday moments that make us pause. What happened, what could explain it, and what evidence could distinguish those explanations?",
+          "The first film, Why Are There Mosquitoes in Shanghai in December?, compares temperature, life cycles and overwintering, using timelines and diagrams to examine an observation.",
+          "The first film has release records on Douyin and WeChat Channels. A follow-up on Shanghai’s warmth and El Niño remains in topic research and is not presented as a completed film."
+        ],
+        "highlight": false,
+        "status": "First film published · Release recorded 7 December 2026",
+        "accessNote": "The first film has Chinese narration and captions. The viewing link opens Douyin; it is also published on WeChat Channels. The external platform may require its app or a sign-in.",
+        "cover": {
+          "file": "portfolio-everyday.svg",
+          "alt": "Everyday science concept illustration: a mosquito and a city skyline."
+        },
+        "case": {
+          "label": "EVERYDAY SCIENCE · START WITH SOMETHING YOU NOTICE",
+          "title": "Why are there mosquitoes in Shanghai in December?",
+          "cards": [
+            [
+              "An observation",
+              "Did a warm spell recently produce these mosquitoes, or have they already survived for a long time?"
+            ],
+            [
+              "Work through the timing",
+              "Distinguish adult lifespan after emergence from different overwintering strategies, and compare the time each explanation needs."
+            ],
+            [
+              "Check the hypotheses",
+              "Read surveys and research with attention to place, year and conditions, rather than turning one sighting into a universal conclusion."
+            ]
+          ],
+          "images": [
+            [
+              "portfolio-everyday.svg",
+              "Everyday science concept illustration: a mosquito and a city skyline.",
+              1265,
+              712
+            ]
+          ],
+          "note": "This is a subject concept illustration. The first film’s status follows the dual-platform release record of 7 December 2026; review samples are not embedded here.",
+          "steps": [
+            [
+              "State a first hypothesis",
+              "Make the intuitive explanation explicit and list the conditions that need checking."
+            ],
+            [
+              "Compare possibilities",
+              "Use the life cycle and temperature changes to see whether each explanation fits the timing."
+            ],
+            [
+              "Return to the observation",
+              "Revisit the mosquito in front of you with the evidence, allowing conclusions to change with the conditions."
+            ]
+          ],
+          "foot": "The film identifies the synthesised author voice, illustrative street animation and chart sources. Later topics are distinguished from published films."
+        },
+        "actionLabel": "Watch the first film"
       }
     ],
     "teachingExample": {
@@ -1735,6 +2740,35 @@
     "teachingOverview": {
       "title": "Bring a good question into the classroom.",
       "intro": "Connect a physical intuition with a clear explanation through tasks, modelling and feedback. Explore a complete lesson and a ten-minute hands-on activity."
+    },
+    "portfolio": {
+      "title": "Work & projects",
+      "intro": "From classroom questions to stories in science and history. Explore learning tools, films and narrative work by direction.",
+      "categories": [
+        {
+          "id": "learning",
+          "title": "Learning & teaching",
+          "intro": "Connect explanations, practice, experiments and feedback, with lesson-planning and question-selection tools for teachers."
+        },
+        {
+          "id": "film",
+          "title": "Science & humanities films",
+          "intro": "Follow everyday questions, science history and city history through diagrams, maps and narration."
+        },
+        {
+          "id": "stories",
+          "title": "Comics & drama",
+          "intro": "Character choices told through comics, voiced comics and short drama, distinguishing sources, adaptation and alternate history."
+        }
+      ],
+      "featuredIds": [
+        "physics-learning-platform",
+        "virtual-lab",
+        "konigsberg",
+        "jianan-letters",
+        "matachiro",
+        "reborn-mary"
+      ]
     }
   }
 }

@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 import json
 import hashlib
+import re
 
 
 root = Path(__file__).resolve().parents[1]
@@ -66,8 +67,18 @@ for relative, page in pages.items():
 ids = [project['id'] for project in data['zh']['projects']]
 assert len(ids) == len(set(ids)), 'Duplicate project IDs'
 assert ids == [project['id'] for project in data['en']['projects']], 'Language route mismatch'
-routes = ['', 'about', 'research', 'teaching'] + ['projects/' + item for item in ids]
+assert [p['category'] for p in data['zh']['projects']] == [p['category'] for p in data['en']['projects']], 'Category language mismatch'
+assert not re.search(r'/(?:Users|Volumes)/|file://|localhost|127\.0\.0\.1', json.dumps(data)), 'Private path in public content'
+routes = ['', 'about', 'research', 'teaching', 'projects'] + ['projects/' + item for item in ids]
 for language in ('zh', 'en'):
+    portfolio = data[language]['portfolio']
+    categories = [category['id'] for category in portfolio['categories']]
+    assert categories == ['learning', 'film', 'stories'], 'Portfolio categories mismatch'
+    featured = portfolio['featuredIds']
+    assert len(featured) == len(set(featured)) == 6, 'Expected six distinct featured projects'
+    assert set(featured) == {p['id'] for p in data[language]['projects'] if p.get('highlight')}
+    assert featured == data['zh']['portfolio']['featuredIds'], 'Featured language mismatch'
+    assert {p['category'] for p in data[language]['projects']} == set(categories)
     for route in routes:
         relative = f'{language}/{route + "/" if route else ""}index.html'
         page = pages[relative]
@@ -77,8 +88,24 @@ for language in ('zh', 'en'):
             expected = origin + '/' + code + '/' + (route + '/' if route else '')
             assert page.alternates.get(hreflang) == expected, relative
     for project in data[language]['projects']:
+        for field in ('title', 'kicker', 'summary', 'story', 'features'):
+            assert project[field], (language, project['id'], field)
+        if project['id'] in featured:
+            assert project['status'] and project.get('cover'), project['id']
+        if project.get('url'):
+            url = urlsplit(project['url'])
+            assert url.scheme in ('', 'https', 'http'), project['id']
+            assert url.hostname not in {'localhost', '127.0.0.1'}, project['id']
+            if not url.scheme and not url.netloc:
+                target = dist / unquote(url.path).lstrip('/')
+                assert (target / 'index.html' if target.is_dir() else target).is_file(), project['id']
         if project.get('cover'):
             assert (dist / 'assets' / project['cover']['file']).is_file(), project['id']
+        for image in project.get('case', {}).get('images', []):
+            assert (dist / 'assets' / image[0]).is_file(), (project['id'], image[0])
+        if project.get('case'):
+            case = project['case']
+            assert case['steps'] and all(len(step) == 2 and all(step) for step in case['steps']), project['id']
         for resource in project.get('downloads', []):
             pdf = dist / resource['url'].lstrip('/')
             assert pdf.read_bytes().startswith(b'%PDF-'), resource['url']

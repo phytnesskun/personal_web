@@ -1,11 +1,11 @@
 const UI = {
   zh: {
-    name: '亓炳堃', nav: ['项目', '研究', '关于', '联系'], skip: '跳至正文', menu: '打开导航',
-    hero: '探索物理。<br>分享理解。', eyebrow: 'PHYSICS, TEACHING & AI',
+    name: '亓炳堃', nav: ['作品与项目', '研究', '关于', '联系'], skip: '跳至正文', menu: '打开导航',
+    hero: '探索物理。<br>分享理解。', eyebrow: 'PHYSICS, TEACHING & STORIES',
     intro: '我是亓炳堃，一名理科教师与理论物理研究者。我也在用 AI 构建教学工具，让课堂中的好问题，遇见更好的学习方式。',
     projects: '探索我的项目', research: '阅读我的研究', portrait: '亓炳堃的户外个人照片',
     caption: '研究、课堂与代码之间，保持好奇。', credentials: ['国际学校理科教学', '非厄米光子学研究', 'ASU 工程硕士'],
-    selected: '01 / SELECTED WORK', workTitle: '从课堂出发，<br>把想法做成工具。', workIntro: '教学里的具体需求，是我探索 AI 与软件开发的起点。',
+    selected: '01 / SELECTED WORK', workTitle: '从课堂的问题，<br>走进更大的世界。', workIntro: '学习工具、科学与人文影像、漫画与剧情创作：这里是我把好奇心变成作品的几种方式。',
     featureLabel: '代表项目 / FEATURED PROJECT', featureTitle: 'CAIE 9702<br>AS 物理题库', featureDesc: '按知识点组织历年试题，为专题练习与课堂备课提供更直接的入口。',
     case: '了解这个项目', visit: '进入题库', questionCount: 'AS 题目', countDate: '页面统计 · 2026 年 10 月', others: '更多教学工具',
     labLabel: '02 / A LITTLE EXPLORATION', labTitle: '亲手试一试，<br>理解就近了一点。', labIntro: '两个波相遇，会发生什么？调节相位与振幅，观察叠加后的变化。这是我喜欢的讲解方式：先看见，再推导。',
@@ -15,14 +15,14 @@ const UI = {
     contactLabel: 'LET’S CONNECT', contactTitle: '一起聊聊下一个好问题。', contactIntro: '关于理科教学、物理研究，或 AI 教学工具的想法，欢迎交流。', email: '写一封邮件', scholar: 'Google Scholar', back: '返回首页', backProjects: '返回项目', overview: '项目介绍', features: '功能与使用场景', moreProjects: '其他项目',
     access: '使用入口', accessNote: '题库在独立网站运行，按原有方式登录或输入访问口令。', curriculum: 'COURSE / CAIE 9702', workflow: '一个课堂使用场景', workflowIntro: '以 AS 波动专题为例：', steps: ['选择 AS 阶段与相关知识点', '按试卷、考季等条件筛选题目', '加入选题篮，组织专题练习', '选择题目与答案的打印形式'],
     researchPageTitle: '研究与论文', researchPageIntro: '我关注非厄米光学系统中的对称性、零模与光的局域化。以下论文记录了我参与探索的几个问题。', researchAreas: ['非厄米光子学', 'PT 对称性', '光学零模'],
-    aboutPageTitle: '你好，我是亓炳堃。', education: '学习与研究经历', teaching: '课堂里的我', lifeTitle: '书桌之外', teachingIntro: '把概念讲清楚，也给学生自己发现的空间。', footer: '亓炳堃 / Bingkun Qi', footerNote: 'Physics · Teaching · AI', updated: '内容更新于 2026 年 10 月', error: '页面暂时未能加载，请刷新重试。'
+    aboutPageTitle: '你好，我是亓炳堃。', education: '学习与研究经历', teaching: '课堂里的我', lifeTitle: '书桌之外', teachingIntro: '把概念讲清楚，也给学生自己发现的空间。', footer: '亓炳堃 / Bingkun Qi', footerNote: 'Physics · Teaching · Stories', updated: '内容更新于 2026 年 12 月', error: '页面暂时未能加载，请刷新重试。'
   },
   en: {
-    name: 'Bingkun Qi', nav: ['Projects', 'Research', 'About', 'Contact'], skip: 'Skip to content', menu: 'Open navigation',
-    hero: 'Exploring physics.<br>Sharing understanding.', eyebrow: 'PHYSICS, TEACHING & AI',
+    name: 'Bingkun Qi', nav: ['Work & projects', 'Research', 'About', 'Contact'], skip: 'Skip to content', menu: 'Open navigation',
+    hero: 'Exploring physics.<br>Sharing understanding.', eyebrow: 'PHYSICS, TEACHING & STORIES',
     intro: 'I’m Bingkun, a science educator and theoretical physics researcher. I also build teaching tools with AI, exploring better ways to bring good questions into the classroom.',
     projects: 'Explore my work', research: 'Read my research', portrait: 'An outdoor portrait of Bingkun Qi', caption: 'Staying curious, between research, classrooms and code.', credentials: ['International science education', 'Non-Hermitian photonics', 'Master of Engineering, ASU'],
-    selected: '01 / SELECTED WORK', workTitle: 'Ideas from the classroom.<br>Tools for learning.', workIntro: 'Everyday teaching needs are my starting point for exploring AI and software.',
+    selected: '01 / SELECTED WORK', workTitle: 'Questions from the classroom.<br>Stories beyond it.', workIntro: 'Learning tools, films about science and history, comics and drama: different ways to turn curiosity into something to explore.',
     featureLabel: 'FEATURED PROJECT', featureTitle: 'CAIE 9702<br>AS Physics Bank', featureDesc: 'Past-paper questions organized by topic, with a clearer path to focused practice and lesson preparation.',
     case: 'Explore the project', visit: 'Open question bank', questionCount: 'AS questions', countDate: 'Interface count · October 2026', others: 'More teaching tools',
     labLabel: '02 / A LITTLE EXPLORATION', labTitle: 'Try something.<br>See it differently.', labIntro: 'What happens when two waves meet? Adjust their phase and amplitude to explore superposition. An invitation to observe first, then work through the mathematics.',
@@ -31,7 +31,7 @@ const UI = {
     contactLabel: 'LET’S CONNECT', contactTitle: 'What’s your next good question?', contactIntro: 'I welcome conversations about science education, physics research and AI tools for teaching.', email: 'Send an email', scholar: 'Google Scholar', back: 'Back to home', backProjects: 'Back to projects', overview: 'About this project', features: 'Features and use cases', moreProjects: 'Other projects',
     access: 'Try the tool', accessNote: 'The question bank runs on its own website and keeps its existing sign-in or access-code flow.', curriculum: 'COURSE / CAIE 9702', workflow: 'A classroom use case', workflowIntro: 'For an AS lesson on waves:', steps: ['Choose AS and the relevant topic', 'Filter by paper, exam session and other criteria', 'Add questions to a focused practice set', 'Choose how to print questions and answers'],
     researchPageTitle: 'Research & publications', researchPageIntro: 'I study symmetry, zero modes and localization in non-Hermitian optical systems. These papers document some of the questions I have explored with collaborators.', researchAreas: ['Non-Hermitian photonics', 'Parity–time symmetry', 'Photonic zero modes'],
-    aboutPageTitle: 'Hello, I’m Bingkun.', education: 'Learning & research', teaching: 'In the classroom', lifeTitle: 'Beyond the desk', teachingIntro: 'Making concepts clear, and leaving room for students to discover.', footer: 'Bingkun Qi / 亓炳堃', footerNote: 'Physics · Teaching · AI', updated: 'Updated October 2026', error: 'This page could not load. Please refresh to try again.'
+    aboutPageTitle: 'Hello, I’m Bingkun.', education: 'Learning & research', teaching: 'In the classroom', lifeTitle: 'Beyond the desk', teachingIntro: 'Making concepts clear, and leaving room for students to discover.', footer: 'Bingkun Qi / 亓炳堃', footerNote: 'Physics · Teaching · Stories', updated: 'Updated December 2026', error: 'This page could not load. Please refresh to try again.'
   }
 };
 
@@ -43,17 +43,17 @@ const routeParts = location.pathname.split('/').filter(Boolean);
 const urlLanguage = ['zh','en'].includes(routeParts[0]) ? routeParts.shift() : null;
 let lang = urlLanguage || 'zh';
 const path = '/' + routeParts.join('/');
-const route = path.startsWith('/projects/') ? 'project' : path === '/research' ? 'research' : path === '/about' ? 'about' : path === '/teaching' ? 'teaching' : 'home';
+const route = path.startsWith('/projects/') ? 'project' : path === '/projects' ? 'projects' : path === '/research' ? 'research' : path === '/about' ? 'about' : path === '/teaching' ? 'teaching' : 'home';
 const projectId = routeParts[1];
 const languageUrl = l => '/' + l + (path === '/' ? '/' : path + '/') + location.hash;
-Object.assign(UI.zh, {intro:'我是亓炳堃，国际学校物理与数学教师、非厄米光子学研究者，也是一名 AI 教学工具开发者。我把研究中的好奇心带进课堂，再把教学中的需求做成工具。',contactIntro:'欢迎交流国际课程教学、教育工具合作与物理研究。邮件中可以告诉我你的问题或想法。'});
-Object.assign(UI.en, {intro:'I’m Bingkun Qi: an international-school physics and mathematics teacher, a researcher in non-Hermitian photonics, and a builder of teaching tools with AI. I bring research questions into the classroom and turn teaching needs into tools.',contactIntro:'For international science teaching, educational tool collaborations or physics research, send me a question or an idea.'});
+Object.assign(UI.zh, {intro:'我是亓炳堃，国际学校物理与数学教师、非厄米光子学研究者。我开发学习工具，也用漫画、声音和影像讲科学与历史。',contactIntro:'欢迎交流国际课程教学、教育工具、物理研究，以及科学与历史的故事创作。'});
+Object.assign(UI.en, {intro:'I’m Bingkun Qi, an international-school physics and mathematics teacher and a researcher in non-Hermitian photonics. I build learning tools and tell stories about science and history through comics, sound and film.',contactIntro:'For international science teaching, learning tools, physics research or stories about science and history, send me a question or an idea.'});
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrow = '<span aria-hidden="true">↗</span>';
 const external = (url, text, cls='text-link') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text)} ${arrow}</a>`;
 
 function header(t) {
- return `<a class="skip" href="#main">${t.skip}</a><header class="site-header wrap"><a href="/" class="brand" aria-label="${esc(t.footer)}"><span class="brand-mark" aria-hidden="true">亓</span><span>${t.name}<small>${lang==='zh'?'BINGKUN QI':'PHYSICS, TEACHING & AI'}</small></span></a><button class="menu-toggle" aria-label="${t.menu}" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="${lang==='zh'?'主导航':'Main navigation'}"><a href="/#projects">${t.nav[0]}</a><a href="/#physics-lab">${lang==='zh'?'物理演示':'Physics demos'}</a><a href="/teaching/" ${route==='teaching'?'aria-current="page"':''}>${lang==='zh'?'教学':'Teaching'}</a><a href="/research/" ${route==='research'?'aria-current="page"':''}>${t.nav[1]}</a><a href="/about/" ${route==='about'?'aria-current="page"':''}>${t.nav[2]}</a><a href="#contact">${t.nav[3]}</a><div class="language" aria-label="Language"><button data-lang="zh" aria-pressed="${lang==='zh'}">中</button><span>/</span><button data-lang="en" aria-pressed="${lang==='en'}">EN</button></div></nav></header>`;
+ return `<a class="skip" href="#main">${t.skip}</a><header class="site-header wrap"><a href="/" class="brand" aria-label="${esc(t.footer)}"><span class="brand-mark" aria-hidden="true">亓</span><span>${t.name}<small>${lang==='zh'?'BINGKUN QI':'PHYSICS, TEACHING & STORIES'}</small></span></a><button class="menu-toggle" aria-label="${t.menu}" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="${lang==='zh'?'主导航':'Main navigation'}"><a href="/projects/" ${route==='projects'?'aria-current="page"':''}>${t.nav[0]}</a><a href="/teaching/" ${route==='teaching'?'aria-current="page"':''}>${lang==='zh'?'学习与教学':'Learning & teaching'}</a><a href="/research/" ${route==='research'?'aria-current="page"':''}>${t.nav[1]}</a><a href="/about/" ${route==='about'?'aria-current="page"':''}>${t.nav[2]}</a><div class="language" aria-label="Language"><button data-lang="zh" aria-pressed="${lang==='zh'}">中</button><span>/</span><button data-lang="en" aria-pressed="${lang==='en'}">EN</button></div></nav></header>`;
 }
 function footer(t) {
  const icpLink = route==='home' ? '<a class="icp-registration" href="https://beian.miit.gov.cn/">鲁ICP备2026070984号-1</a>' : '';
@@ -63,7 +63,7 @@ function paperRow(p,t,index) {
  return `<article class="paper-row"><span class="paper-number">${String(index+1).padStart(2,'0')}</span><div><p class="paper-meta">${esc(p.journal)} <span>${p.year}</span></p><h3><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)} ${arrow}</a></h3>${route==='research'?`<p class="authors">${esc(p.authors)}</p><p class="paper-summary">${esc(p.summary)}</p>`:''}</div></article>`;
 }
 function projectRows(d,t,current='') {
- return d.projects.filter(p=>p.id!==current).map((p,i)=>`<a class="project-row" href="/projects/${esc(p.id)}/"><span class="project-order">${String(i+1).padStart(2,'0')}</span><div><p class="small-label">${esc(p.kicker)}</p><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></div><span class="circle-arrow" aria-hidden="true">↗</span></a>`).join('');
+ return d.projects.filter(p=>p.id!==current).map((p,i)=>`<a class="project-row" href="/projects/${esc(p.id)}/"><span class="project-order">${String(i+1).padStart(2,'0')}</span><div><p class="small-label">${esc(p.kicker)}</p><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>${p.status?`<p class="project-status">${esc(p.status)}</p>`:''}</div><span class="circle-arrow" aria-hidden="true">↗</span></a>`).join('');
 }
 function projectArt(t,kind='caie-physics') {
  const labels={'caie-physics':['9702','PHYSICS','AS'],'igcse-maths':['4MB1','MATHEMATICS','IGCSE'],'edexcel-maths':['A–L','MATHEMATICS','EDEXCEL'],esat:['ESAT','SCIENCE & MATHEMATICS','PRACTICE'],'student-feedback':['FEED','STUDENT FEEDBACK','TEACHING']};
@@ -71,7 +71,14 @@ function projectArt(t,kind='caie-physics') {
  return `<div class="project-art" aria-label="${esc(l.join(' '))}"><div class="art-top"><span>${l[1]}</span><span>${l[2]}</span></div><span class="art-code">${l[0]}</span><svg class="art-wave" viewBox="0 0 480 130" aria-hidden="true"><path d="M0 65 Q30 0 60 65 T120 65 T180 65 T240 65 T300 65 T360 65 T420 65 T480 65"/><path d="M0 65 Q30 130 60 65 T120 65 T180 65 T240 65 T300 65 T360 65 T420 65 T480 65"/><line x1="0" y1="65" x2="480" y2="65"/></svg><div class="art-bottom">${kind==='caie-physics'?`<strong>3,232 <span>${t.questionCount}</span></strong><span>${t.countDate}</span>`:`<strong>${l[1]}</strong><span>${lang==='zh'?'教学工具系列':'TEACHING TOOLS'}</span>`}</div></div>`;
 }
 function portfolioHighlights(d,t) {
- return `<div class="portfolio-highlights">${d.projects.filter(p=>p.highlight).map(p=>`<article class="portfolio-highlight"><a class="portfolio-cover ${p.id==='teaching-design'?'diagram-cover':''}" href="/projects/${esc(p.id)}/" aria-label="${esc(p.title)}"><img src="/assets/${esc(p.cover.file)}" alt="${esc(p.cover.alt)}" width="1265" height="712" loading="lazy"></a><div class="portfolio-copy"><p class="small-label">${esc(p.kicker)}</p><h3><a href="/projects/${esc(p.id)}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p><p class="project-status">${esc(p.status)}</p><a class="text-link" href="/projects/${esc(p.id)}/">${t.case} →</a>${p.url?`<p>${projectAction(p,t)}</p>`:''}</div></article>`).join('')}</div>`;
+ const featured=d.portfolio.featuredIds.map(id=>d.projects.find(p=>p.id===id));
+ return `<div class="portfolio-highlights">${featured.map(p=>`<article class="portfolio-highlight"><a class="portfolio-cover" href="/projects/${esc(p.id)}/" aria-label="${esc(p.title)}"><img src="/assets/${esc(p.cover.file)}" alt="${esc(p.cover.alt)}" width="1265" height="712" loading="lazy"></a><div class="portfolio-copy"><p class="small-label">${esc(p.kicker)}</p><h3><a href="/projects/${esc(p.id)}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p><p class="project-status">${esc(p.status)}</p><a class="text-link" href="/projects/${esc(p.id)}/">${t.case}</a></div></article>`).join('')}</div>`;
+}
+function portfolioCategories(d,base='/projects/') {
+ return `<nav class="portfolio-categories" aria-label="${lang==='zh'?'作品分类':'Work categories'}">${d.portfolio.categories.map(c=>`<a href="${base}#${esc(c.id)}"><h3>${esc(c.title)}</h3><p>${esc(c.intro)}</p></a>`).join('')}</nav>`;
+}
+function projects(d,t) {
+ return `<main id="main" class="wrap inner-main"><a class="back-link" href="/">${t.back}</a><section class="page-heading"><p class="eyebrow">WORK / LEARNING / STORIES</p><h1>${esc(d.portfolio.title)}</h1><p>${esc(d.portfolio.intro)}</p></section>${portfolioCategories(d,'')}<div class="portfolio-groups">${d.portfolio.categories.map(c=>`<section class="portfolio-group" id="${esc(c.id)}" aria-labelledby="heading-${esc(c.id)}"><div class="section-heading"><div><p class="eyebrow">${c.id==='learning'?'LEARNING & TEACHING':c.id==='film'?'SCIENCE & HUMANITIES':'COMICS & DRAMA'}</p><h2 id="heading-${esc(c.id)}">${esc(c.title)}</h2></div><p class="section-lead">${esc(c.intro)}</p></div><div class="project-list">${projectRows({projects:d.projects.filter(p=>p.category===c.id)},t)}</div></section>`).join('')}</div></main>`;
 }
 function projectAction(p,t,cls='text-link') {
  if(p.url) {
@@ -92,7 +99,8 @@ function physicsHub(d,t) {
 
 function home(d,t) {
  return `<main id="main"><section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span class="small-star" aria-hidden="true">✳</span> ${t.eyebrow}</p><h1>${t.hero}</h1><p class="hero-intro">${t.intro}</p><div class="hero-actions"><a href="#projects" class="button dark">${t.projects} ${arrow}</a><a href="/research/" class="text-link">${t.research} <span aria-hidden="true">→</span></a></div></div><figure class="hero-portrait"><div class="portrait-frame"><img src="/assets/portrait.png" width="1440" height="1439" alt="${t.portrait}" fetchpriority="high"><span class="portrait-index">BQ / 01</span></div><figcaption>${t.caption}</figcaption><span class="portrait-star" aria-hidden="true">✳</span></figure></section><div class="credentials wrap">${t.credentials.map(x=>`<span><i aria-hidden="true"></i>${x}</span>`).join('')}</div>
- <section class="section wrap" id="projects"><div class="section-heading"><div><p class="eyebrow">${t.selected}</p><h2>${t.workTitle}</h2></div><p class="section-lead">${t.workIntro}</p></div>${portfolioHighlights(d,t)}<h3 class="tools-heading">${t.others}</h3><article class="featured"><div class="feature-copy"><p class="small-label">${t.featureLabel}</p><h3>${t.featureTitle}</h3><p>${t.featureDesc}</p><a class="button light" href="/projects/caie-physics/">${t.case} ${arrow}</a></div><a href="/projects/caie-physics/" class="feature-cover" aria-label="${t.case}"><div class="product-cover"><img src="/assets/caie-interface.png" width="1265" height="712" alt="${lang==='zh'?'AS 物理题库的筛选与选题篮界面':'AS Physics question filters and selection basket'}" loading="lazy"><span>${lang==='zh'?'真实界面 · AS 阶段':'LIVE INTERFACE · AS STAGE'}</span></div></a></article><div class="project-list">${projectRows({projects:d.projects.filter(p=>!p.highlight)},t,'caie-physics')}</div></section>
+ <section class="section wrap" id="projects"><div class="section-heading"><div><p class="eyebrow">${t.selected}</p><h2>${t.workTitle}</h2></div><p class="section-lead">${t.workIntro}</p></div>${portfolioHighlights(d,t)}${portfolioCategories(d)}<a class="button light" href="/projects/">${lang==='zh'?'查看全部作品与项目':'Browse all work & projects'}</a></section>
+
  ${physicsHub(d,t)}
  <section class="section wrap" id="research"><div class="section-heading"><div><p class="eyebrow">${t.researchLabel}</p><h2>${t.researchTitle}</h2></div><div class="section-lead"><p>${t.researchIntro}</p><a href="/research/" class="text-link">${t.allResearch} ${arrow}</a></div></div><div class="paper-list">${[d.papers[3],d.papers[0],d.papers[2]].map((p,i)=>paperRow(p,t,i)).join('')}</div></section>
  <section class="about-strip wrap"><div><p class="eyebrow">${t.aboutLabel}</p><h2>${t.aboutTitle}</h2><p>${t.aboutIntro}</p><a href="/about/" class="text-link">${t.moreAbout} ${arrow}</a></div><div class="life-type"><span class="life-line" aria-hidden="true">↗</span>${t.life.map((x,i)=>`<span class="life-word life-word-${i}">${x}</span>`).join('')}<p>${t.lifeNote}</p></div></section></main>`;
@@ -106,7 +114,7 @@ function about(d,t) {
 function project(d,t) {
  const p=d.projects.find(x=>x.id===projectId);
  if(!p) return `<main id="main" class="wrap inner-main"><h1>404</h1><a href="/">${t.back}</a></main>`;
- return `<main id="main" class="wrap inner-main"><a class="back-link" href="/#projects">← ${t.backProjects}</a><section class="project-heading page-heading"><p class="eyebrow">${esc(p.kicker)}</p><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p>${p.status?`<p class="project-status">${esc(p.status)}</p>`:''}${projectAction(p,t,'button dark')}</section>${p.case||CASES[lang][p.id]?caseStudy(p):`<div class="project-banner">${projectArt(t,p.id)}</div>`}<div class="project-body"><div><section><h2>${t.overview}</h2>${p.story.map(x=>`<p>${esc(x)}</p>`).join('')}</section><section><h2>${t.features}</h2><ul class="feature-list">${p.features.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>${p.id==='caie-physics'?`<section><h2>${t.workflow}</h2><p>${t.workflowIntro}</p><ol class="workflow-list">${t.steps.map((x,i)=>`<li><span>0${i+1}</span>${x}</li>`).join('')}</ol></section>`:''}${projectResources(p)}</div><aside><p class="eyebrow">${p.url?t.access:(lang==='zh'?'项目状态':'PROJECT STATUS')}</p><p>${p.accessNote?esc(p.accessNote):p.id==='student-feedback'?(lang==='zh'?'系统提供教师与学生各自的使用入口，支持中文与英文界面。':'The system provides separate entry points for teachers and students, with Chinese and English interfaces.'):t.accessNote}</p>${projectAction(p,t)}<hr>${external(SCHOLAR,t.scholar)}</aside></div><section class="related-projects"><h2>${t.moreProjects}</h2>${projectRows(d,t,p.id)}</section></main>`;
+ return `<main id="main" class="wrap inner-main"><a class="back-link" href="/projects/">← ${t.backProjects}</a><section class="project-heading page-heading"><p class="eyebrow">${esc(p.kicker)}</p><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p>${p.status?`<p class="project-status">${esc(p.status)}</p>`:''}${projectAction(p,t,'button dark')}</section>${p.case||CASES[lang][p.id]?caseStudy(p):`<div class="project-banner">${projectArt(t,p.id)}</div>`}<div class="project-body"><div><section><h2>${t.overview}</h2>${p.story.map(x=>`<p>${esc(x)}</p>`).join('')}</section><section><h2>${t.features}</h2><ul class="feature-list">${p.features.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>${p.id==='caie-physics'?`<section><h2>${t.workflow}</h2><p>${t.workflowIntro}</p><ol class="workflow-list">${t.steps.map((x,i)=>`<li><span>0${i+1}</span>${x}</li>`).join('')}</ol></section>`:''}${projectResources(p)}</div><aside><p class="eyebrow">${p.url?t.access:(lang==='zh'?'项目状态':'PROJECT STATUS')}</p><p>${p.accessNote?esc(p.accessNote):p.id==='student-feedback'?(lang==='zh'?'系统提供教师与学生各自的使用入口，支持中文与英文界面。':'The system provides separate entry points for teachers and students, with Chinese and English interfaces.'):t.accessNote}</p>${projectAction(p,t)}<hr>${external(SCHOLAR,t.scholar)}</aside></div><section class="related-projects"><h2>${t.moreProjects}</h2>${projectRows(d,t,p.id)}</section></main>`;
 }
 function render() {
  const t=UI[lang], d=content[lang];
@@ -114,8 +122,8 @@ function render() {
  const menuWasOpen=document.querySelector('.menu-toggle')?.getAttribute('aria-expanded')==='true';
  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
  document.body.dataset.language=lang;
- document.title = `${route==='research'?t.researchPageTitle:route==='about'?t.aboutPageTitle:route==='teaching'?d.teachingOverview.title:route==='project'?(d.projects.find(p=>p.id===projectId)?.title||'Project'):t.footer} — ${lang==='zh'?'物理 · 教学 · AI':'Physics · Teaching · AI'}`;
- document.getElementById('app').innerHTML=header(t)+({home,research,about,project,teaching}[route](d,t))+footer(t);
+ document.title = `${route==='research'?t.researchPageTitle:route==='about'?t.aboutPageTitle:route==='teaching'?d.teachingOverview.title:route==='projects'?d.portfolio.title:route==='project'?(d.projects.find(p=>p.id===projectId)?.title||'Project'):t.footer} — ${lang==='zh'?'物理 · 教学 · 故事':'Physics · Teaching · Stories'}`;
+ document.getElementById('app').innerHTML=header(t)+({home,projects,research,about,project,teaching}[route](d,t))+footer(t);
  if(previousLab&&document.querySelector('wave-lab')){document.querySelector('wave-lab').replaceWith(previousLab);previousLab.setAttribute('lang',lang);}
  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(lang===b.dataset.lang)return;const y=scrollY;lang=b.dataset.lang;history.pushState({language:lang},'',languageUrl(lang));try{localStorage.setItem('bq-language',lang);}catch{}render();scrollTo(0,y);document.querySelector(`[data-lang="${lang}"]`)?.focus({preventScroll:true});}));
  enhancePage();

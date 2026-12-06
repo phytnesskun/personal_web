@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1265" height="712" viewBox="0 0 1265 712" role="img" aria-labelledby="title desc">
+<title id="title">生活里的小问题</title><desc id="desc">Original concept illustration for this project introduction; not a screenshot or a film still.</desc>
+<rect width="1265" height="712" fill="#0d1929"/>
+<path d="M65 170H1200M65 560H1200" stroke="#304357" stroke-width="2"/>
+<g font-family="system-ui,-apple-system,sans-serif" fill="#a5d5a5"><text x="70" y="102" font-size="25" letter-spacing="4">EVERYDAY SCIENCE</text></g>
+<g fill="none" stroke="#a5d5a5" stroke-width="4"><circle cx="920" cy="265" r="60"/><path d="M180 460V345H320V460M340 460V300H490V460M510 460V370H650V460M185 460H1090"/><ellipse cx="710" cy="290" rx="32" ry="55"/><ellipse cx="665" cy="275" rx="55" ry="20" transform="rotate(25 665 275)"/><ellipse cx="755" cy="275" rx="55" ry="20" transform="rotate(-25 755 275)"/><path d="M710 235V205M685 320L645 350M735 320L775 350M690 340L670 385M730 340L750 385"/></g>
+<g font-family="system-ui,-apple-system,sans-serif"><text x="70" y="625" fill="#ecf3fa" font-size="42" font-weight="600">生活里的小问题</text><text x="70" y="674" fill="#a5d5a5" font-size="22" letter-spacing="3">OBSERVE · ASK · EXPLAIN</text></g>
+</svg>
